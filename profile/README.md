@@ -1,12 +1,24 @@
-## Hi there 👋
+# Mobilin Systems
 
-<!--
+Mobilin Systems is focused on software engineering,
+information systems and technology solutions for
+the aviation industry.
 
-**Here are some ideas to get you started:**
+## Areas of Focus
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- Aviation Systems Engineering
+- Airline and Airport Information Systems
+- Operational Software
+- Aviation Information Technology
+- Systems Integration
+- Ground Systems and Infrastructure
+
+## GitHub
+
+This organization serves as a repository for selected
+software projects, technical documentation, engineering
+resources and research initiatives.
+
+---
+
+A Mobilin Technology initiative.
